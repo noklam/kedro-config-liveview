@@ -1,0 +1,51 @@
+body {
+    font-family: Inter, Arial, sans-serif;
+    margin: 0;
+}
+
+.split {
+    display: flex;
+    height: 100vh;
+    position: relative;
+}
+
+.pane {
+    padding: 12px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.left {
+    border-right: none;
+}
+
+.right {
+    overflow: auto;
+}
+
+.resize-handle {
+    width: 4px;
+    background-color: #ddd;
+    cursor: col-resize;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease;
+}
+
+.resize-handle:hover {
+    background-color: #007acc;
+}
+
+.resize-handle:active {
+    background-color: #005a9e;
+}
+
+.error {
+    color: #b00020;
+    margin-bottom: 8px;
+}
+
+pre {
+    background: #f6f8fa;
+    padding: 12px;
+    border-radius: 6px;
+}
